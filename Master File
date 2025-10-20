@@ -1,0 +1,281 @@
+
+"""
+File for students to paste their group code
+
+"""
+import turtle as trtl
+# Create a screen object
+wn = trtl.Screen() # wn is window
+wn.setup(width=800, height=600)
+
+def mr_caces(x,y,color):
+  # Create a turtle object
+  t = trtl.Turtle()
+  t.speed(0)  # Set the fastest drawing speed
+  
+  t.penup()
+  t.goto(x,y)
+  t.pendown()
+  
+  # Set fill and pen colors
+  t.color(color)
+  t.fillcolor(color)
+  
+  # Begin filling the shape
+  t.begin_fill()
+  
+  # Draw the left side of the heart
+  t.left(140)
+  t.forward(113)
+  
+  # Draw the left curve
+  for i in range(200):
+      t.right(1)
+      t.forward(1)
+  
+  # Draw the right curve
+  t.left(120)
+  for i in range(200):
+      t.right(1)
+      t.forward(1)
+  
+  # Draw the right side of the heart
+  t.forward(113)
+  
+  # End filling the shape
+  t.end_fill()
+  
+  # Hide the turtle 
+  t.hideturtle()
+
+list = ["red","orange","yellow","blue","violet","pink","brown","black"]
+for i in range(1):
+    mr_caces(10*i,-10*i,list[i])
+"""
+
+"""
+=======
+place all code after here
+"""
+def group_31():
+  painter = trtl.Turtle()
+  painter.penup()
+  painter.goto(110,0)
+  painter.pendown()
+  painter.pencolor("red")
+  painter.pensize(8)
+  painter.fillcolor("blue")
+  painter.begin_fill()
+  painter.circle(60,360,5)
+  painter.end_fill()
+  #next shape
+  painter.pencolor("green")
+  painter.pensize(7)
+  painter.penup()
+  painter.goto(-100, 0)
+  painter.pendown()
+  painter.circle(75,360,7)
+  # next shape
+  painter.penup()
+  painter.goto(0,-150)
+  painter.pendown()
+  painter.pensize(5)
+  painter.pencolor("yellow")
+  painter.fillcolor("black")
+  painter.begin_fill()
+  painter.circle(45,360,3)
+  painter.end_fill()
+  # return to origin 
+  painter.penup()
+  painter.goto(0,0)
+group_31()
+def group14():
+  import turtle
+  painter=turtle.Turtle()
+  #Green pentagon
+  painter.up()
+  painter.goto(100,100)
+  painter.down()
+  painter.pensize(5)
+  painter.fillcolor("green")
+  painter.begin_fill()
+  painter.circle(50,360,5)
+  painter.end_fill() 
+  
+  painter.up()
+  painter.goto(0,0)
+  painter.down()
+  
+  painter.pensize(10)
+  painter.pencolor("Black") 
+  painter.fillcolor("Blue")
+  
+#Blue Circle 
+  painter.begin_fill()
+  painter.circle(50) 
+  painter.end_fill()
+  
+  painter.up()
+  painter.goto(-100,-100)
+  painter.down()
+  
+  #Red trapezoid
+  painter.pensize(2)
+  painter.fillcolor("red")
+  painter.begin_fill()
+  painter.circle(75,180,3)
+  painter.end_fill()
+  painter.left(90)
+  painter.forward(150)
+  
+  painter.up()
+  painter.goto(0,0)
+group14()
+
+def group35():
+  #Code for circle
+  painter = trtl.Turtle()
+  painter.penup()
+  painter.right(90)
+  painter.forward(50)
+  painter.pendown()
+  painter.pensize(10)
+  painter.begin_fill()
+  painter.pencolor("red")
+  painter.fillcolor("red")
+  painter.circle(70)
+  painter.end_fill()
+  #Code for square
+  painter.penup()
+  painter.left(275)
+  painter.forward(150)
+  painter.pendown()
+  painter.pencolor("green")
+  painter.circle(100,360,4)
+  #code for triangle
+  painter.penup()
+  painter.left(90)
+  painter.forward(250)
+  painter.left(90)
+  painter.forward(250)
+  painter.fillcolor("blue")
+  painter.pendown()
+  painter.pensize(2)
+  painter.pencolor("blue")
+  painter.begin_fill()
+  painter.circle(70,360,3)
+  painter.end_fill()
+  painter.penup()
+  painter.goto(0,0)
+
+group35()
+# the 3 shapes function defined here:
+def group3():
+  painter = trtl.Turtle()
+  painter.penup()
+  painter.goto(-70,-50)
+
+  painter.pendown()
+  painter.pensize(10)
+  painter.fillcolor("yellow")
+  painter.begin_fill()
+  painter.circle(40)
+  painter.end_fill()
+  painter.penup()
+
+  painter.goto(-150,-50)
+  painter.pensize(2)
+  painter.pencolor("blue")
+  painter.fillcolor("red")
+  painter.pendown()
+  painter.begin_fill()
+  painter.circle(40,360,5)
+  painter.end_fill()
+  painter.penup()
+
+  painter.goto(-100,-150)
+  painter.pensize(5)
+  painter.pencolor("purple")
+  painter.pendown()
+  painter.circle(20,360,3)
+  painter.penup()
+
+# calling the function
+group3()
+
+def group32():
+  painter = trtl.Turtle()
+  painter.pensize(3)
+  
+  painter.fillcolor("black")
+  painter.begin_fill()
+  painter.right(45)
+  painter.circle(50,360,4)
+  painter.end_fill()
+      
+  painter.penup()
+  painter.goto(-50,-50)
+    
+  painter.pensize(1)  
+  painter.fillcolor("green")
+  painter.left(180)
+  painter.goto(120,-60)
+  painter.pendown()
+  painter.right(180)
+  painter.begin_fill()
+  painter.circle(30,180,2)
+  painter.end_fill()
+      
+  painter.penup()
+  painter.goto(-50,-70)
+  painter.pendown()
+    
+  painter.pensize(5)  
+  painter.fillcolor("red")
+  painter.begin_fill()
+  painter.circle(70,360,8)
+  painter.end_fill()
+  painter.penup()
+      
+  painter.goto(0,0)
+  painter.fillcolor("black")
+  
+  
+def group5():
+  painter = trtl.Turtle()
+  
+  painter.penup()
+  painter.goto(-200,0)
+  painter.down()
+  painter.begin_fill()
+  painter.fillcolor("yellow")
+  painter.circle(50)
+  painter.end_fill()
+  
+  painter.penup()
+  painter.forward(300)
+  painter.pendown()
+  painter.pensize(5)
+  
+  painter.begin_fill()
+  painter.fillcolor("red")
+  painter.circle(100,360,4)
+  painter.end_fill()
+  painter.penup()
+  
+  painter.right(90)
+  painter.forward(50)
+  painter.pendown()
+  painter.pensize(10)
+  painter.begin_fill()
+  painter.fillcolor("blue")
+  painter.circle(30,360,3)
+  painter.end_fill()
+  painter.penup()
+  
+  painter.goto(0,0)
+
+group5()
+group32()
+
+wn.mainloop()
